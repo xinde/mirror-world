@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#192040">
+<meta name="description" content="一滑两步，带着白天的小猫和夜晚的小狗同时回家。32 关双世界镜像解谜，支持离线游玩。">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon-180.png">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+<title>镜像世界 · 猫狗回家记</title>
+</head>
+<body>
+<main>
+  <header>
+    <h1><img src="icon-192.png" alt="">镜像世界</h1>
+    <button id="sound" aria-label="声音" class="round"></button>
+    <button id="help" aria-label="玩法说明" class="round"></button>
+  </header>
+  <section id="stats" aria-label="关卡进度">
+    <button id="select" aria-label="选择关卡"></button>
+    <span>步数 <b id="steps"></b></span>
+    <i></i>
+    <span>最少 <b id="optimum"></b></span>
+  </section>
+  <div id="worlds" role="group" aria-label="在棋盘上滑动，一起移动小猫和小狗">
+    <section id="day" class="world"></section>
+    <section id="night" class="world"></section>
+    <div class="seam" aria-hidden="true"></div>
+  </div>
+  <div id="guide">
+    <span id="tip" role="status"></span>
+    <button id="hint">提示</button>
+  </div>
+  <div id="controls">
+    <button id="undo" class="tool">撤销</button>
+    <div id="pad"></div>
+    <button id="reset" class="tool">重来</button>
+  </div>
+</main>
+<dialog aria-labelledby="heading">
+  <button id="close" class="round" aria-label="关闭"></button>
+  <h2 id="heading"></h2>
+  <div id="details"></div>
+</dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>
